@@ -1,0 +1,44 @@
+{
+  "final_code": "R1",
+  "final_method": "random",
+  "selection_rule": "tam development 3-fold inner CV'de en yüksek mean AP (eşitlikte düşük SD)",
+  "dev_inner_AP_mean": 0.4295466342422243,
+  "dev_inner_AP_sd": 0.03350334963345771,
+  "best_manual": "M2",
+  "best_random": "R1",
+  "config": {
+    "code": "R1",
+    "optimizer": "sgd",
+    "scheduler": true,
+    "unknown_strategy": "category",
+    "activation": "tanh",
+    "batch_size": 32,
+    "clipping": false,
+    "dropout": 0.2,
+    "hidden": [
+      32
+    ],
+    "lr": 0.066326,
+    "scaler": "standard",
+    "weight_decay": 1e-05
+  },
+  "threshold": 0.5,
+  "primary_seed": 12930,
+  "stability_seeds": [
+    12930,
+    13030,
+    13130
+  ],
+  "seeds": {
+    "python": 12928,
+    "numpy": 12929,
+    "torch": 12930,
+    "dev_test_split": 12931,
+    "outer_cv": 12932,
+    "inner_cv": 12933,
+    "early_stop_split": 12934,
+    "random_search": 12935,
+    "bootstrap": 12936
+  },
+  "n_params": 2049
+}

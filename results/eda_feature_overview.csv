@@ -1,0 +1,20 @@
+,tür,dtype,benzersiz,NaN,'unknown',pdays=999,'unknown' %
+age,sayısal,int64,66,0,0,0,0.0
+campaign,sayısal,int64,25,0,0,0,0.0
+pdays,sayısal,int64,20,0,0,3166,0.0
+previous,sayısal,int64,7,0,0,0,0.0
+emp.var.rate,sayısal,float64,10,0,0,0,0.0
+cons.price.idx,sayısal,float64,26,0,0,0,0.0
+cons.conf.idx,sayısal,float64,26,0,0,0,0.0
+euribor3m,sayısal,float64,212,0,0,0,0.0
+nr.employed,sayısal,float64,11,0,0,0,0.0
+job,kategorik,str,12,0,31,0,0.94
+marital,kategorik,str,4,0,10,0,0.3
+education,kategorik,str,7,0,133,0,4.04
+default,kategorik,str,3,0,650,0,19.73
+housing,kategorik,str,3,0,87,0,2.64
+loan,kategorik,str,3,0,87,0,2.64
+contact,kategorik,str,2,0,0,0,0.0
+month,kategorik,str,10,0,0,0,0.0
+day_of_week,kategorik,str,5,0,0,0,0.0
+poutcome,kategorik,str,3,0,0,0,0.0

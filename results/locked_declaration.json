@@ -1,0 +1,10 @@
+{
+  "primary_model": "MLP R1 seed 12930",
+  "threshold": 0.5,
+  "stability_seeds": [
+    12930,
+    13030,
+    13130
+  ],
+  "file": "results/test_predictions_locked.csv"
+}
