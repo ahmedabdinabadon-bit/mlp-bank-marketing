@@ -1,0 +1,105 @@
+[
+  {
+    "code": "M1",
+    "purpose": "Temel manuel konfigürasyon",
+    "batch_size": 64,
+    "dropout": 0.0,
+    "activation": "relu",
+    "weight_decay": 0.0001,
+    "clipping": false,
+    "unknown_strategy": "category",
+    "optimizer": "adamw",
+    "hidden": [
+      32
+    ],
+    "scaler": "standard",
+    "lr": 0.001,
+    "scheduler": true
+  },
+  {
+    "code": "M2",
+    "purpose": "Optimizer etkisi (Adam)",
+    "batch_size": 64,
+    "dropout": 0.0,
+    "activation": "relu",
+    "weight_decay": 0.0001,
+    "clipping": false,
+    "unknown_strategy": "category",
+    "optimizer": "adam",
+    "hidden": [
+      32
+    ],
+    "scaler": "standard",
+    "lr": 0.001,
+    "scheduler": true
+  },
+  {
+    "code": "M3",
+    "purpose": "Optimizer etkisi (SGD+Momentum 0.9)",
+    "batch_size": 64,
+    "dropout": 0.0,
+    "activation": "relu",
+    "weight_decay": 0.0001,
+    "clipping": false,
+    "unknown_strategy": "category",
+    "optimizer": "sgd",
+    "hidden": [
+      32
+    ],
+    "scaler": "standard",
+    "lr": 0.001,
+    "scheduler": true
+  },
+  {
+    "code": "M4",
+    "purpose": "Ölçekleme etkisi (MinMax)",
+    "batch_size": 64,
+    "dropout": 0.0,
+    "activation": "relu",
+    "weight_decay": 0.0001,
+    "clipping": false,
+    "unknown_strategy": "category",
+    "optimizer": "adamw",
+    "hidden": [
+      32
+    ],
+    "scaler": "minmax",
+    "lr": 0.001,
+    "scheduler": true
+  },
+  {
+    "code": "M5",
+    "purpose": "Mimari etkisi (64,32)",
+    "batch_size": 64,
+    "dropout": 0.0,
+    "activation": "relu",
+    "weight_decay": 0.0001,
+    "clipping": false,
+    "unknown_strategy": "category",
+    "optimizer": "adamw",
+    "hidden": [
+      64,
+      32
+    ],
+    "scaler": "standard",
+    "lr": 0.001,
+    "scheduler": true
+  },
+  {
+    "code": "M6",
+    "purpose": "LR düşürme etkisi (scheduler kapalı)",
+    "batch_size": 64,
+    "dropout": 0.0,
+    "activation": "relu",
+    "weight_decay": 0.0001,
+    "clipping": false,
+    "unknown_strategy": "category",
+    "optimizer": "adamw",
+    "hidden": [
+      32
+    ],
+    "scaler": "standard",
+    "lr": 0.001,
+    "scheduler": false
+  }
+]
